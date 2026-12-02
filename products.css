@@ -1,0 +1,118 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8fa;
+    color: #503842;
+}
+
+.bouquets-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Page Heading */
+.bouquets-header {
+    text-align: center;
+    padding: 65px 10px 45px;
+}
+
+.bouquets-header h1 {
+    font-size: 45px;
+    color: #b85c78;
+    margin-bottom: 12px;
+}
+
+.bouquets-header p {
+    font-size: 17px;
+    color: #806570;
+}
+
+/* Bouquets */
+.bouquets-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding-bottom: 40px;
+}
+
+.bouquet {
+    width: calc(25% - 23px);
+    min-width: 220px;
+    text-align: center;
+    background-color: white;
+    padding-bottom: 22px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(100, 50, 70, 0.10);
+    transition: 0.3s;
+}
+
+.bouquet:hover {
+    transform: translateY(-6px);
+}
+
+.bouquet img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.bouquet h2 {
+    color: #b85c78;
+    font-size: 20px;
+    margin: 18px 10px 8px;
+}
+
+.bouquet p {
+    color: #806570;
+    font-size: 14px;
+    padding: 0 12px;
+}
+
+/* Customization */
+.customization {
+    text-align: center;
+    padding: 30px 10px 55px;
+}
+
+.customization p {
+    color: #a64f6b;
+    font-size: 20px;
+    font-weight: bold;
+    border-top: 1px solid #e9cbd5;
+    padding-top: 25px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .bouquet {
+        width: calc(50% - 15px);
+        min-width: 0;
+    }
+
+    .bouquet img {
+        height: 230px;
+    }
+}
+
+@media (max-width: 480px) {
+    .bouquet {
+        width: 100%;
+    }
+
+    .bouquet img {
+        height: 300px;
+    }
+
+    .bouquets-header h1 {
+        font-size: 35px;
+    }
+}
